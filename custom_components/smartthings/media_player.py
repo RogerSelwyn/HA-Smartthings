@@ -3,6 +3,15 @@
 from enum import StrEnum
 from typing import Any
 
+from pysmartthings import (
+    Attribute,
+    Capability,
+    Category,
+    Command,
+    DeviceEvent,
+    SmartThings,
+)
+
 from homeassistant.components.media_player import (
     MediaPlayerDeviceClass,
     MediaPlayerEntity,
@@ -14,14 +23,6 @@ from homeassistant.components.media_player import (
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.util import dt as dt_util
-from pysmartthings import (
-    Attribute,
-    Capability,
-    Category,
-    Command,
-    DeviceEvent,
-    SmartThings,
-)
 
 from . import FullDevice, SmartThingsConfigEntry
 from .const import MAIN
@@ -49,7 +50,7 @@ MEDIA_SOURCE_ID_TO_HA_KEY: dict[str, str] = {
 
 
 class SourceType(StrEnum):
-    """ "Source type."""
+    """Source type."""
 
     EXTERNAL = "external"
     APP = "app"
@@ -92,6 +93,7 @@ STD_APP_LIST = {
     "com.samsung.tv.csfs": "Smart TV",
     "com.samsung.tv.searchall": "Smart TV Search",
     "org.tizen.epg": "Tizen EPG",
+    "HEPsqFNie0.tvplusstandalone": "Samsung TV Plus",
 }
 
 MEDIA_PLAYER_CAPABILITIES = (
@@ -414,7 +416,7 @@ class SmartThingsMediaPlayer(SmartThingsEntity, MediaPlayerEntity):  # pylint: d
 
     @property
     def app_id(self) -> str | None:
-        """app id of current playing media."""
+        """App id of current playing media."""
         if self._samsung_source_type == SourceType.APP:
             return self.get_attribute_value(
                 Capability.TV_CHANNEL, Attribute.TV_CHANNEL_NAME
@@ -424,7 +426,7 @@ class SmartThingsMediaPlayer(SmartThingsEntity, MediaPlayerEntity):  # pylint: d
 
     @property
     def app_name(self) -> str | None:
-        """app name of current playing media."""
+        """App name of current playing media."""
         if self._samsung_source_type == SourceType.APP:
             channel_name = self.get_attribute_value(
                 Capability.TV_CHANNEL, Attribute.TV_CHANNEL_NAME
@@ -435,7 +437,7 @@ class SmartThingsMediaPlayer(SmartThingsEntity, MediaPlayerEntity):  # pylint: d
 
     @property
     def media_content_type(self) -> str | None:
-        """app id of current playing media."""
+        """App id of current playing media."""
         # print(f"media_content_type - is_app:{self._samsung_source_type}")
         if self.supports_capability(Capability.SAMSUNG_VD_MEDIA_INPUT_SOURCE):
             return self._media_content_type
