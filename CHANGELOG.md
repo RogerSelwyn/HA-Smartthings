@@ -6,6 +6,8 @@
 - [Minor changes](https://github.com/RogerSelwyn/HA-Smartthings/commit/92c765e05998f1982337740f28206643b7810288) - @RogerSelwyn
 - [Update workflows](https://github.com/RogerSelwyn/HA-Smartthings/commit/8310353c06ee54da0dfbe85f6d9e79f53288623d) - @RogerSelwyn
 - [Update workflows](https://github.com/RogerSelwyn/HA-Smartthings/commit/9dd3992b4b3836cdc419eb7d3c7c9320547c3f62) - @RogerSelwyn
+- [Add Home Assistant Marketplace badge to README](https://github.com/RogerSelwyn/HA-Smartthings/commit/d181d2bd85069f933d4d3ceb03b98b139e1d85f4) - @RogerSelwyn
+- [Add renovate.json](https://github.com/RogerSelwyn/HA-Smartthings/commit/d56cfbc384c78970573ca418da18a229ef223dd1) - @renovate[bot]
 - [Use central renovate config](https://github.com/RogerSelwyn/HA-Smartthings/commit/27beb93e645c1d0ba11ce03f294d62d6130125bd) - @RogerSelwyn
 - [Remove deprecated constants](https://github.com/RogerSelwyn/HA-Smartthings/commit/4364525d4f850b5c11ab28e70d849c653b27d0b2) - @RogerSelwyn
 
@@ -20,9 +22,6 @@
 ### 🔖 Release
 - [Release v1.1.5](https://github.com/RogerSelwyn/HA-Smartthings/commit/d85e5a19f1be8be10a69dc7101994e6164cb4635) - @RogerSelwyn
 
-### Other
-- [Add Home Assistant Marketplace badge to README](https://github.com/RogerSelwyn/HA-Smartthings/commit/d181d2bd85069f933d4d3ceb03b98b139e1d85f4) - @RogerSelwyn
-- [Add renovate.json](https://github.com/RogerSelwyn/HA-Smartthings/commit/d56cfbc384c78970573ca418da18a229ef223dd1) - @renovate[bot]
 
 
 
