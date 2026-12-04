@@ -1,5 +1,32 @@
 # Changelog
 
+## v1.1.5 (2026/12/04)
+### 🧰 Maintenance
+- [Configure Renovate and remove Depndabot](https://github.com/RogerSelwyn/HA-Smartthings/commit/a460b2382dda2aab19754d6ff03b5ec5a55034f5) - @RogerSelwyn
+- [Minor changes](https://github.com/RogerSelwyn/HA-Smartthings/commit/92c765e05998f1982337740f28206643b7810288) - @RogerSelwyn
+- [Update workflows](https://github.com/RogerSelwyn/HA-Smartthings/commit/8310353c06ee54da0dfbe85f6d9e79f53288623d) - @RogerSelwyn
+- [Update workflows](https://github.com/RogerSelwyn/HA-Smartthings/commit/9dd3992b4b3836cdc419eb7d3c7c9320547c3f62) - @RogerSelwyn
+- [Use central renovate config](https://github.com/RogerSelwyn/HA-Smartthings/commit/27beb93e645c1d0ba11ce03f294d62d6130125bd) - @RogerSelwyn
+- [Remove deprecated constants](https://github.com/RogerSelwyn/HA-Smartthings/commit/4364525d4f850b5c11ab28e70d849c653b27d0b2) - @RogerSelwyn
+
+### ⬆️ Dependencies
+- [Auto update requirements.txt](https://github.com/RogerSelwyn/HA-Smartthings/commit/add8f7567484cdd5f2e0b1790b7ee53f88649393) - @actions-user
+- [update dependency ruff to v0.17.4](https://github.com/RogerSelwyn/HA-Smartthings/commit/e0e99cb1a7b220ddf7f74a0fd095b285a65e6122) - @renovate[bot]
+- [update actions/checkout action to v7](https://github.com/RogerSelwyn/HA-Smartthings/commit/226b8c4b67afd0d681eabb4c473f684bb78af5f5) - @renovate[bot]
+- [update dependency ruff to v0.17.5 (#39)](https://github.com/RogerSelwyn/HA-Smartthings/commit/1959bed6458afb50395557a569c8a6c972f508d5) - @renovate[bot]
+- [update dependency ruff to v0.17.6 (#40)](https://github.com/RogerSelwyn/HA-Smartthings/commit/406126cec7593cc805db95daf861e899fb680957) - @renovate[bot]
+- [Bump HA core to 2026.12.0](https://github.com/RogerSelwyn/HA-Smartthings/commit/f870bd76fb251485653aec8263873fd0ecffc0a2) - @RogerSelwyn
+
+### 🔖 Release
+- [Release v1.1.5](https://github.com/RogerSelwyn/HA-Smartthings/commit/d85e5a19f1be8be10a69dc7101994e6164cb4635) - @RogerSelwyn
+
+### Other
+- [Add Home Assistant Marketplace badge to README](https://github.com/RogerSelwyn/HA-Smartthings/commit/d181d2bd85069f933d4d3ceb03b98b139e1d85f4) - @RogerSelwyn
+- [Add renovate.json](https://github.com/RogerSelwyn/HA-Smartthings/commit/d56cfbc384c78970573ca418da18a229ef223dd1) - @renovate[bot]
+
+
+
+
 ## v1.1.4 (2026/11/05)
 ### 🐛 Fixes
 - [Fix pysmartthings dependency](https://github.com/RogerSelwyn/HA-Smartthings/commit/09a344a048eef3bbd3c68f7e38e0f670b948f05e) - @RogerSelwyn
