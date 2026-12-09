@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.6 (2026/12/09)
+### ⬆️ Dependencies
+- [Bump pysmartthings to 4.1.0](https://github.com/RogerSelwyn/HA-Smartthings/commit/4a2083985da3594951c430c63eb019169d69f641) - @RogerSelwyn
+- [Auto update requirements.txt](https://github.com/RogerSelwyn/HA-Smartthings/commit/ad6747e4df4fb83ef8a44a9a784af8beb8087ee9) - @actions-user
+
+### 🔖 Release
+- [Release v1.1.6](https://github.com/RogerSelwyn/HA-Smartthings/commit/7c593d1d408599fdb412358eed914bcbe0388a70) - @RogerSelwyn
+
+
+
+
 ## v1.1.5 (2026/12/04)
 ### 🧰 Maintenance
 - [Configure Renovate and remove Depndabot](https://github.com/RogerSelwyn/HA-Smartthings/commit/a460b2382dda2aab19754d6ff03b5ec5a55034f5) - @RogerSelwyn
